@@ -9,6 +9,8 @@
 
 ``npm install kss-scheibo --save-dev``
 
+Requires Node.js 22 or newer.
+
 ## Setup
 
 Create a ``kss-homepage.md`` and add your styles like [style-documentation](https://github.com/kss-node/kss/blob/spec/SPEC.md#style-documentation) in your source folder.
