@@ -4,7 +4,7 @@
 const KssBuilderHandlebars = require('kss/builder/handlebars');
 const path = require('path');
 const Promise = require('bluebird');
-const glob = Promise.promisify(require('glob'));
+const {glob} = require('glob');
 const fs = Promise.promisifyAll(require('fs-extra'));
 const pug = require('pug');
 
